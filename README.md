@@ -2,7 +2,8 @@
 
 A book with isochrone maps showing how long it took to travel from Paris, from Roman times to today.
 
-[![CI](https://github.com/thomasleplus/time-travel/actions/workflows/ci.yml/badge.svg)](https://github.com/thomasleplus/time-travel/actions/workflows/ci.yml)
+[![CI](https://github.com/thomasleplus/time-travel/actions/workflows/ci.yml/badge.svg?branch=main)](https://github.com/thomasleplus/time-travel/actions?query=workflow:"CI"+branch:main)
+[![Spell check](https://github.com/thomasleplus/time-travel/actions/workflows/spellcheck.yml/badge.svg?branch=main)](https://github.com/thomasleplus/time-travel/actions?query=workflow:"Spell%20check"+branch:main)
 
 ## Requirements
 
