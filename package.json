@@ -6,7 +6,7 @@
     "spellcheck": "cspell --dot --no-progress \"**\""
   },
   "devDependencies": {
-    "@cspell/dict-en-gb": "5.0.38",
+    "@cspell/dict-en-gb": "5.0.41",
     "cspell": "10.7.0"
   }
 }
