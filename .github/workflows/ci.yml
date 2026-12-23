@@ -122,7 +122,7 @@ jobs:
       # Uploaded on every run so the rendered site can be downloaded from
       # any run, and deployed as-is on releases.
       - name: Upload Pages artifact
-        uses: actions/upload-pages-artifact@v5.0.0
+        uses: actions/upload-pages-artifact@v5.0.1
         with:
           path: _book/
 
