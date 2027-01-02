@@ -1,0 +1,15 @@
+# Vulnerabilities osv-scanner should not report in requirements.txt and
+# package-lock.json. osv-scanner reads this file because it sits next to them.
+# Every entry expires, so it has to be looked at again instead of being
+# silently ignored forever. The same vulnerabilities are in .trivyignore (for
+# super-linter's Trivy): remove them from both places.
+
+[[IgnoredVulns]]
+# Pillow ImageMath integer division or modulo by zero triggers a hardware
+# exception that crashes the process (CVE-2026-137940). There is no fixed
+# release yet: 13.0.0 is both affected and the latest. Pillow comes from
+# matplotlib, which never calls ImageMath, and the book's code doesn't use
+# Pillow directly. Remove this entry once Pillow publishes a fixed release.
+id = "GHSA-rr9w-vmjp-9cg9"
+effectiveUntil = 2027-04-01T00:00:00Z
+reason = "No fixed Pillow release yet; matplotlib never calls ImageMath."
