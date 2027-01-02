@@ -26,11 +26,15 @@
     "styles/numeric.csl",
     "styles/reference.docx"
   ],
-  "ignoreRegExpList": ["citation-key"],
+  "ignoreRegExpList": ["citation-key", "ghsa-id"],
   "patterns": [
     {
       "name": "citation-key",
       "pattern": "/@[\\w:.-]+/g"
+    },
+    {
+      "name": "ghsa-id",
+      "pattern": "/GHSA(-[a-z0-9]{4}){3}/g"
     }
   ],
   "overrides": [
